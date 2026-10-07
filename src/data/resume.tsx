@@ -15,9 +15,9 @@ import { Flutter } from "@/components/ui/svgs/flutter";
 export const DATA = {
   name: "Pheaktra",
   initials: "DV",
-  url: "https://dillion.io",
-  location: "San Francisco, CA",
-  locationLink: "https://www.google.com/maps/place/sanfrancisco",
+  url: "https://pheaktra-portfolio.vercel.app/",
+  location: "Phnom Penh, Cambodia",
+  locationLink: "https://www.google.com/maps/place/phnompenh",
   description:
     "A passionate Web-Developer specializing in crafting responsive, user-friendly, and visually appealing websites.",
   summary:
@@ -129,11 +129,11 @@ export const DATA = {
       end: "2022",
     },
     {
-      school: "University of Waterloo",
+      school: "Enlish Education Center (EEC)",
       href: "#",
-      degree: "Bachelor's Degree of Computer Science (BCS)",
+      degree: "8 Grade",
       logoUrl: "/graduate.png",
-      start: "2016",
+      start: "2018",
       end: "2021",
     },
     {
@@ -151,16 +151,15 @@ export const DATA = {
       href: "https://psar-online.onrender.com/",
       dates: "Nov 2026 - Oct 2024",
       active: true,
-      description: "PERN Stack Project - React.js, Node.js, Express.js, PostgreSQL, Prisma, TailwindCSS, Stripe, Shadcn UI, Magic UI",
+      description:
+        "PERN Stack Project - React.js, Node.js, Express.js, PostgreSQL, Prisma, TailwindCSS, Stripe, Shadcn UI, Magic UI",
       technologies: [
-        "Next.js",
+        "React.js",
         "Typescript",
         "PostgreSQL",
         "Prisma",
         "TailwindCSS",
         "Stripe",
-        "Shadcn UI",
-        "Magic UI",
       ],
       links: [
         {
@@ -173,98 +172,70 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Magic UI",
-      href: "https://magicui.design",
-      dates: "June 2023 - Present",
+      title: "Mantic Cup",
+      href: "https://manticcup.vercel.app/",
+      dates: "June 2025 - Present",
       active: true,
-      description:
-        "Designed, developed and sold animated UI components for developers.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
-      ],
+      description: "Designed, developed and sold animated UI components.",
+      technologies: ["React.js", "Typescript", "MySQL", "TailwindCSS"],
       links: [
         {
           type: "Website",
-          href: "https://magicui.design",
+          href: "https://manticcup.vercel.app/",
           icon: <Icons.globe className="size-3" />,
         },
-        {
-          type: "Source",
-          href: "https://github.com/magicuidesign/magicui",
-          icon: <Icons.github className="size-3" />,
-        },
       ],
-      image: "",
-      video: "https://cdn.magicui.design/bento-grid.mp4",
+      image: "/mantic-web.png",
+      video: "",
     },
     {
-      title: "llm.report",
-      href: "https://llm.report",
-      dates: "April 2023 - September 2023",
+      title: "Real Time Chat App",
+      href: "https://imessage-gz4s.onrender.com/",
+      dates: "August 2026 - September 2026",
       active: true,
       description:
-        "Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.",
+        "MERN Stack Project - React.js & Socket.io for real-time messaging, Node.js & Express.js for backend, MongoDB for database, TailwindCSS for styling.",
+      technologies: [
+        "React.js",
+        "Typescript",
+        "PostgreSQL",
+        "TailwindCSS",
+        "Socket.io",
+        "Stream",
+      ],
+      links: [
+        {
+          type: "Application",
+          href: "https://imessage-gz4s.onrender.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/real-time.webp",
+      video: "",
+    },
+    {
+      title: "Movie Website",
+      href: "https://pt-movie-next-js.vercel.app/",
+      dates: "April 2026 - March 2026",
+      active: true,
+      description:
+        "Next.js Project - TMDB API for movie data, Next.js for server-side rendering, TailwindCSS for styling, and React for building UI components.",
       technologies: [
         "Next.js",
         "Typescript",
-        "PostgreSQL",
-        "Prisma",
+        "Typescript",
         "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
         "Cloudflare Workers",
       ],
       links: [
         {
           type: "Website",
-          href: "https://llm.report",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/dillionverma/llm.report",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "https://cdn.llm.report/openai-demo.mp4",
-    },
-    {
-      title: "Automatic Chat",
-      href: "https://automatic.chat",
-      dates: "April 2023 - March 2024",
-      active: true,
-      description:
-        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
-        "Cloudflare Workers",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://automatic.chat",
+          href: "https://pt-movie-next-js.vercel.app/",
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
+      image: "/movie-web.webp",
+      video: "",
     },
   ],
   hackathons: [
