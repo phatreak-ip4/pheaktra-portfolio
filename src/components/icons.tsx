@@ -1,10 +1,24 @@
-import { GlobeIcon, MailIcon } from "lucide-react";
+import {
+  GlobeIcon,
+  HouseIcon,
+  LayoutGridIcon,
+  MailIcon,
+  SunIcon,
+  UserRoundIcon,
+  WrenchIcon,
+} from "lucide-react";
 
 export type IconProps = React.HTMLAttributes<SVGElement>;
 
 export const Icons = {
   globe: (props: IconProps) => <GlobeIcon {...props} />,
   email: (props: IconProps) => <MailIcon {...props} />,
+  home: (props: IconProps) => <HouseIcon {...props} />,
+  about: (props: IconProps) => <UserRoundIcon {...props} />,
+  work: (props: IconProps) => <LayoutGridIcon {...props} />,
+  skills: (props: IconProps) => <WrenchIcon {...props} />,
+  contact: (props: IconProps) => <MailIcon {...props} />,
+  sun: (props: IconProps) => <SunIcon {...props} />,
   linkedin: (props: IconProps) => (
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" {...props}>
       <title>LinkedIn</title>

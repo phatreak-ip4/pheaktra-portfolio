@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, NotebookIcon } from "lucide-react";
+import { HomeIcon } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
@@ -13,7 +13,7 @@ import { Tailwind } from "@/components/ui/svgs/tailwind";
 import { Flutter } from "@/components/ui/svgs/flutter";
 
 export const DATA = {
-  name: "Pheaktra",
+  name: "Ry Pheaktra",
   initials: "DV",
   url: "https://pheaktra-portfolio.vercel.app/",
   location: "Phnom Penh, Cambodia",
@@ -38,44 +38,27 @@ export const DATA = {
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
-    { href: "/blog", icon: NotebookIcon, label: "Blog" },
+    { href: "/about", icon: Icons.about, label: "About" },
+    { href: "/work", icon: Icons.work, label: "Work" },
+    { href: "/skills", icon: Icons.skills, label: "Skills" },
+    { href: "/contact", icon: Icons.contact, label: "Contact" },
   ],
+
   contact: {
+    // TODO: replace with your real email and phone number
     email: "hello@example.com",
-    tel: "+123456789",
+    tel: "+855000000000",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://dub.sh/dillion-github",
+        url: "https://github.com/phatreak-ip4",
         icon: Icons.github,
-        navbar: true,
-      },
-
-      LinkedIn: {
-        name: "LinkedIn",
-        url: "https://dub.sh/dillion-linkedin",
-        icon: Icons.linkedin,
-
-        navbar: true,
-      },
-      X: {
-        name: "X",
-        url: "https://dub.sh/dillion-twitter",
-        icon: Icons.x,
-
-        navbar: true,
-      },
-      Youtube: {
-        name: "Youtube",
-        url: "https://dub.sh/dillion-youtube",
-        icon: Icons.youtube,
         navbar: true,
       },
       email: {
         name: "Send Email",
-        url: "#",
+        url: "#", // TODO: replace with "mailto:your-email@example.com"
         icon: Icons.email,
-
         navbar: false,
       },
     },
@@ -92,7 +75,7 @@ export const DATA = {
       start: "May 2025",
       end: "Present",
       description:
-        "Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.",
+        "Designed and developed a full-stack, responsive website for PSC Computer to elevate their online presence and digital store experience. Built with modern web technologies, the platform features an intuitive product showcase, optimized page performance, and a seamless user experience across all devices.",
     },
     {
       company: "Mantic Cup",
@@ -104,7 +87,7 @@ export const DATA = {
       start: "May 2025",
       end: "Present",
       description:
-        "Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.",
+        "Built a dynamic, fully responsive website for Mantic Cup designed to showcase tournament highlights, schedules, and team standings. Focused on delivering a visually engaging user interface with smooth navigation, real-time updates, and an optimized experience for competitive gaming fans across desktop and mobile devices.",
     },
     {
       company: "KiloIT",
@@ -116,7 +99,7 @@ export const DATA = {
       start: "January 2024",
       end: "June 2024",
       description:
-        "Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.",
+        "Designed and built an enterprise-grade website for KiloIT to showcase their IT solutions, training programs, and technology services. Focused on driving user engagement with a modern aesthetic, clear service offerings, and an intuitive navigation architecture optimized for high performance and lead generation.",
     },
   ],
   education: [

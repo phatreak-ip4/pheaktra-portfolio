@@ -58,7 +58,7 @@ export function ProjectCard({
     <div
       className={cn(
         "flex flex-col h-full border border-border rounded-xl overflow-hidden hover:ring-2 cursor-pointer hover:ring-muted transition-all duration-200",
-        className
+        className,
       )}
     >
       <div className="relative shrink-0">
@@ -126,9 +126,9 @@ export function ProjectCard({
         </div>
         {tags && tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mt-auto">
-            {tags.map((tag) => (
+            {tags.map((tag, idx) => (
               <Badge
-                key={tag}
+                key={`${tag}-${idx}`}
                 className="text-[11px] font-medium border border-border h-6 w-fit px-2"
                 variant="outline"
               >
