@@ -10,7 +10,7 @@ const BLUR_FADE_DELAY = 0.04;
 
 export default function SkillsPage() {
   return (
-    <main className="flex flex-col gap-8 sm:mt-10">
+    <main className="mt-10 flex flex-col gap-8">
       <header className="space-y-3">
         <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl">
           Skills

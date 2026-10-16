@@ -39,7 +39,7 @@ export default function ContactPage() {
   );
 
   return (
-    <main className="flex flex-col gap-12 sm:mt-10">
+    <main className="mt-10 flex flex-col gap-12">
       {/* Header */}
       <BlurFade delay={0.1} inView>
         <header className="relative space-y-4">
