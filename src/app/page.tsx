@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import BlurFade from "@/components/magicui/blur-fade";
 import { MorphingText } from "@/components/ui/morphing-text";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
@@ -37,8 +36,6 @@ const slugs = [
 const images = slugs.map(
   (slug) => `https://cdn.simpleicons.org/${slug}/${slug}`,
 );
-
-
 
 export default function Page() {
   return (

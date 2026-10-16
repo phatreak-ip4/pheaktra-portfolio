@@ -1,4 +1,4 @@
-import React from "react";
+import type { ComponentType, SVGProps } from "react";
 import { Code, Database, Server, Wrench } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
@@ -22,30 +22,32 @@ import { GitHub } from "@/components/ui/svgs/gitHub";
 import { GitLab } from "@/components/ui/svgs/gitLab";
 import { Postman } from "@/components/ui/svgs/postman";
 
-export const iconMap: Record<string, React.ComponentType<any>> = {
-  Code: (props) => <Code {...props} />,
-  Database: (props) => <Database {...props} />,
-  Server: (props) => <Server {...props} />,
-  Wrench: (props) => <Wrench {...props} />,
-  ReactLight: (props) => <ReactLight {...props} />,
-  NextjsIconDark: (props) => <NextjsIconDark {...props} />,
-  Typescript: (props) => <Typescript {...props} />,
-  Nodejs: (props) => <Nodejs {...props} />,
-  Laravel: (props) => <Laravel {...props} />,
-  Php: (props) => <Php {...props} />,
-  Git: (props) => <Git {...props} />,
-  GoogleAnalytics: (props) => <GoogleAnalytics {...props} />,
-  Mysql: (props) => <Mysql {...props} />,
-  Tailwind: (props) => <Tailwind {...props} />,
-  Flutter: (props) => <Flutter {...props} />,
-  Html5: (props) => <Html5 {...props} />,
-  Css3: (props) => <Css3 {...props} />,
-  Bootstrap: (props) => <Bootstrap {...props} />,
-  ExpressJS: (props) => <ExpressJS {...props} />,
-  JavaScript: (props) => <JavaScript {...props} />,
-  Postgresql: (props) => <Postgresql {...props} />,
-  Mongodb: (props) => <Mongodb {...props} />,
-  GitHub: (props) => <GitHub {...props} />,
-  GitLab: (props) => <GitLab {...props} />,
-  Postman: (props) => <Postman {...props} />,
+export type IconComponentProps = SVGProps<SVGSVGElement>;
+
+export const iconMap: Record<string, ComponentType<IconComponentProps>> = {
+  Code: (props: IconComponentProps) => <Code {...props} />,
+  Database: (props: IconComponentProps) => <Database {...props} />,
+  Server: (props: IconComponentProps) => <Server {...props} />,
+  Wrench: (props: IconComponentProps) => <Wrench {...props} />,
+  ReactLight: (props: IconComponentProps) => <ReactLight {...props} />,
+  NextjsIconDark: (props: IconComponentProps) => <NextjsIconDark {...props} />,
+  Typescript: (props: IconComponentProps) => <Typescript {...props} />,
+  Nodejs: (props: IconComponentProps) => <Nodejs {...props} />,
+  Laravel: (props: IconComponentProps) => <Laravel {...props} />,
+  Php: (props: IconComponentProps) => <Php {...props} />,
+  Git: (props: IconComponentProps) => <Git {...props} />,
+  GoogleAnalytics: (props: IconComponentProps) => <GoogleAnalytics {...props} />,
+  Mysql: (props: IconComponentProps) => <Mysql {...props} />,
+  Tailwind: (props: IconComponentProps) => <Tailwind {...props} />,
+  Flutter: (props: IconComponentProps) => <Flutter {...props} />,
+  Html5: (props: IconComponentProps) => <Html5 {...props} />,
+  Css3: (props: IconComponentProps) => <Css3 {...props} />,
+  Bootstrap: (props: IconComponentProps) => <Bootstrap {...props} />,
+  ExpressJS: (props: IconComponentProps) => <ExpressJS {...props} />,
+  JavaScript: (props: IconComponentProps) => <JavaScript {...props} />,
+  Postgresql: (props: IconComponentProps) => <Postgresql {...props} />,
+  Mongodb: (props: IconComponentProps) => <Mongodb {...props} />,
+  GitHub: (props: IconComponentProps) => <GitHub {...props} />,
+  GitLab: (props: IconComponentProps) => <GitLab {...props} />,
+  Postman: (props: IconComponentProps) => <Postman {...props} />,
 };

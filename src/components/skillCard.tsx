@@ -4,7 +4,24 @@ import { useState } from "react";
 import BlurFade from "./magicui/blur-fade";
 import { iconMap } from "./iconMap";
 
-function SkillCard({ group, BLUR_FADE_DELAY, id }) {
+type SkillTechnology = {
+  name: string;
+  icon?: string;
+};
+
+type SkillGroup = {
+  category: string;
+  icon?: string;
+  technologies: ReadonlyArray<SkillTechnology>;
+};
+
+type SkillCardProps = {
+  group: SkillGroup;
+  BLUR_FADE_DELAY: number;
+  id: number;
+};
+
+function SkillCard({ group, BLUR_FADE_DELAY, id }: SkillCardProps) {
   const [isOpen, setIsOpen] = useState(true);
 
   return (
