@@ -17,7 +17,7 @@ export default function ContactSection() {
         <p>
           &copy; {new Date().getFullYear()} {DATA.name}
         </p>
-        <p>Built with Next.js, shadcn/ui, Tailwind CSS and Magic UI.</p>
+        <p>Built with Next.js, Tailwind CSS and Magic UI.</p>
       </div>
     </footer>
   );

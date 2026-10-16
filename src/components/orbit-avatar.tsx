@@ -1,21 +1,19 @@
+"import client";
+
+import { useEffect, useState } from "react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { cn } from "@/lib/utils";
 
 type OrbitAvatarProps = {
-  /** Icon image URLs (same array you were passing to <IconCloud images={...} />) */
   images: string[];
-  /** Avatar image url */
   src: string;
-  /** Alt text for avatar */
   alt: string;
-  /** Fallback initials */
   fallback: string;
-  /** Seconds for one full orbit */
   duration?: number;
   className?: string;
 };
 
-// Deterministic pseudo-random (0..1) so server and client render the same layout
+// Deterministic pseudo-random (0..1)
 function seeded(n: number) {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
@@ -29,15 +27,19 @@ export function OrbitAvatar({
   duration = 80,
   className,
 }: OrbitAvatarProps) {
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
   const total = images.length;
 
   const items = images.map((url, i) => {
-    // Spread evenly around the circle, with a small jitter so it feels scattered
     const angle = (i / total) * Math.PI * 2 + (seeded(i + 1) - 0.5) * 0.35;
-    // Radius as % of container (avatar edge is ~31%, container edge is 50%)
-    const radius = 33 + seeded(i + 40) * 14; // 33% – 47%
-    const size = 5 + seeded(i + 80) * 4.5; // 5% – 9.5% of container width
-    const opacity = 0.35 + seeded(i + 120) * 0.65; // 0.35 – 1 (fake depth)
+    const radius = 33 + seeded(i + 40) * 14;
+    const size = 5 + seeded(i + 80) * 4.5;
+    const opacity = 0.35 + seeded(i + 120) * 0.65;
     const x = 50 + radius * Math.cos(angle);
     const y = 50 + radius * Math.sin(angle);
     return { url, x, y, size, opacity, key: `${url}-${i}` };
@@ -56,35 +58,36 @@ export function OrbitAvatar({
         className="absolute inset-[8%] rounded-full bg-[radial-gradient(circle,rgba(99,102,241,0.18)_0%,transparent_70%)] blur-2xl"
       />
 
-      {/* Orbiting icons */}
-      <div className="orbit-ring absolute inset-0 z-0" aria-hidden>
-        {items.map((item) => (
-          <div
-            key={item.key}
-            className="absolute"
-            style={{
-              left: `${item.x}%`,
-              top: `${item.y}%`,
-              width: `${item.size}%`,
-              aspectRatio: "1 / 1",
-              transform: "translate(-50%, -50%)",
-              opacity: item.opacity,
-            }}
-          >
-            {/* Counter-rotate so icons always stay upright */}
-            <div className="orbit-upright size-full">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={item.url}
-                alt=""
-                loading="lazy"
-                draggable={false}
-                className="size-full object-contain select-none"
-              />
+      {/* Orbiting icons (Only render after client mount to prevent SSR mismatch) */}
+      {isMounted && (
+        <div className="orbit-ring absolute inset-0 z-0" aria-hidden>
+          {items.map((item) => (
+            <div
+              key={item.key}
+              className="absolute"
+              style={{
+                left: `${item.x}%`,
+                top: `${item.y}%`,
+                width: `${item.size}%`,
+                aspectRatio: "1 / 1",
+                transform: "translate(-50%, -50%)",
+                opacity: item.opacity,
+              }}
+            >
+              <div className="orbit-upright size-full">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={item.url}
+                  alt=""
+                  loading="lazy"
+                  draggable={false}
+                  className="size-full object-contain select-none"
+                />
+              </div>
             </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
 
       {/* Avatar in the center */}
       <div className="absolute inset-0 z-10 flex items-center justify-center pointer-events-none">

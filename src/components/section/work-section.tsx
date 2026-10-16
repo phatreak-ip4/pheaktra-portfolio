@@ -1,7 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
-"use client";
-
-import { useState } from "react";
 import {
   Accordion,
   AccordionContent,
@@ -11,23 +7,7 @@ import {
 import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
-
-function LogoImage({ src, alt }: { src: string; alt: string }) {
-  const [imageError, setImageError] = useState(false);
-
-  if (!src || imageError) {
-    return null;
-  }
-
-  return (
-    <img
-      src={src}
-      alt={alt}
-      className="hidden"
-      onError={() => setImageError(true)}
-    />
-  );
-}
+import Image from "next/image";
 
 export default function WorkSection() {
   return (
@@ -43,7 +23,7 @@ export default function WorkSection() {
         collapsible
         className="grid w-full gap-10 sm:gap-12"
       >
-        {DATA.work.map((work, index) => (
+        {DATA.work.map((work) => (
           <AccordionItem
             key={work.company}
             value={work.company}
@@ -92,13 +72,12 @@ export default function WorkSection() {
             {/* Company logo + name */}
             <div className="mt-3 flex items-center gap-2.5">
               {work.logoUrl && (
-                <img
+                <Image
                   src={work.logoUrl}
                   alt={`${work.company} logo`}
-                  className="size-6 shrink-0 border rounded-full object-contain"
-                  onError={(e) => {
-                    e.currentTarget.style.display = "none";
-                  }}
+                  width={24}
+                  height={24}
+                  className="size-6 shrink-0 rounded-full border object-contain"
                 />
               )}
 
@@ -110,14 +89,10 @@ export default function WorkSection() {
             {/* Work description */}
             <AccordionContent className="overflow-visible pb-0 pt-0">
               <div className="pt-2.5">
-                <p className="text-xs leading-6 sm:text-sm sm:leading-[1.8]">
-                  {work.description}
-                </p>
-
-                {/* Default data preserved; no extra fields required */}
-                {work.logoUrl && (
-                  <LogoImage src={work.logoUrl} alt={work.company} />
-                )}
+                <p
+                  dangerouslySetInnerHTML={{ __html: work.description }}
+                  className="text-xs leading-6 sm:text-sm sm:leading-[1.8]"
+                />
               </div>
             </AccordionContent>
           </AccordionItem>

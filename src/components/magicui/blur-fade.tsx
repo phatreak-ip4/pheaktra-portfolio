@@ -60,4 +60,5 @@ const BlurFade = ({
   );
 };
 
+export { BlurFade };
 export default BlurFade;
