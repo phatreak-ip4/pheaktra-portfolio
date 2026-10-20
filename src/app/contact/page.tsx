@@ -1,7 +1,7 @@
 
 import { DATA } from "@/data/resume";
 import { BlurFade } from "@/components/magicui/blur-fade";
-import { MagicCard } from "@/components/magicui/magic-card";
+import { MagicCard } from "@/components/ui/magic-card";
 import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
 

@@ -1,5 +1,5 @@
 import SkillCard from "@/components/skillCard";
-import { BlurFade } from "@/components/ui/blur-fade";
+import { BlurFade } from "@/components/magicui/blur-fade";
 import { DATA } from "@/data/resume";
 import type { Metadata } from "next";
 

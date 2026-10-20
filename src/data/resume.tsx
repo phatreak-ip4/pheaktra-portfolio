@@ -139,7 +139,7 @@ export const DATA = {
       school: "Hun Sen Russey Chroy Primary School",
       description:
         "Completed my primary school education, where I built foundational skills in literacy, mathematics, and basic problem-solving. During these early years, I developed essential habits of curiosity, teamwork, discipline, and a strong enthusiasm for learning that set the stage for my academic journey.",
-      href: "https://www.facebook.com/HunSenSereypheapHighSchool",
+      href: "https://www.facebook.com/profile.php?id=100064333493912",
       degree: "School",
       logoUrl: "/graduation.png",
       start: "2010",
@@ -263,7 +263,6 @@ export const DATA = {
         "Next.js Project - TMDB API for movie data, Next.js for server-side rendering, TailwindCSS for styling, and React for building UI components.",
       technologies: [
         "Next.js",
-        "Typescript",
         "Typescript",
         "TailwindCSS",
         "Cloudflare Workers",
