@@ -93,10 +93,6 @@ export default function Navbar() {
               </Tooltip>
             );
           })}
-        <Separator
-          orientation="vertical"
-          className="h-2/3 m-auto w-px bg-border"
-        />
         <Tooltip>
           <TooltipTrigger asChild>
             <DockIcon className="rounded-3xl cursor-pointer size-full bg-background p-0 text-muted-foreground backdrop-blur-3xl border border-border transition-colors hover:bg-muted hover:text-foreground">
