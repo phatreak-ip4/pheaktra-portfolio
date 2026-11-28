@@ -81,12 +81,6 @@ export const DATA = {
     email: "rypheaktra120624@gmail.com",
     tel: "+855 93 965 667",
     social: {
-      // GitHub: {
-      //   name: "GitHub",
-      //   url: "https://github.com/phatreak-ip4",
-      //   icon: Icons.github,
-      //   navbar: true,
-      // },
       email: {
         name: "Send Email",
         url: "mailto:rypheaktra120624@gmail.com",
