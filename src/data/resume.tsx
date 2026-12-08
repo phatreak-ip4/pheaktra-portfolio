@@ -33,7 +33,7 @@ export const DATA = {
       category: "Backend Development",
       description:
         "Designing scalable server-side applications, logic, and RESTful APIs.",
-      icon: "Server", // or database/server icon
+      icon: "Server",
       technologies: [
         { name: "Node.js", icon: "Nodejs" },
         { name: "ExpressJS", icon: "ExpressJS" },
