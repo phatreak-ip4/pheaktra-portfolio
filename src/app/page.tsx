@@ -84,15 +84,15 @@ export default function Page() {
         </section>
         <section>
           <Terminal className="h-auto max-h-none">
-            <TypingAnimation>&gt; const dev = &#123;</TypingAnimation>
+            <TypingAnimation>&gt; const developer = &#123;</TypingAnimation>
             <AnimatedSpan className="pl-4">
               <span>
-                name: <span className="text-green-500">RY Pheaktra</span>,
+                Full Name: <span className="text-green-500">Ry Pheaktra</span>,
               </span>
             </AnimatedSpan>
             <AnimatedSpan className="pl-4">
               <span>
-                role: <span className="text-green-500">Web Developer</span>,
+                Role: <span className="text-green-500">Web Developer</span>,
               </span>
             </AnimatedSpan>
             <AnimatedSpan className="pl-4">
@@ -106,13 +106,13 @@ export default function Page() {
             </AnimatedSpan>
             <AnimatedSpan className="pl-4">
               <span>
-                stack: [<span className="text-yellow-500">Front-End</span>,{" "}
+                Stack: [<span className="text-yellow-500">Front-End </span>&{" "}
                 <span className="text-yellow-500">Back-End</span>],
               </span>
             </AnimatedSpan>
             <AnimatedSpan className="pl-4">
               <span>
-                passion: <span className="text-green-500">Web Developer</span>
+                Passion: <span className="text-green-500">Web Developer, Camera Enthusiast</span>
               </span>
             </AnimatedSpan>
             <AnimatedSpan>&#125;;</AnimatedSpan>

@@ -15,8 +15,6 @@ export const DATA = {
   skills: [
     {
       category: "Frontend & Mobile",
-      description:
-        "Building responsive, dynamic user interfaces and cross-platform applications.",
       icon: "Code",
       technologies: [
         { name: "React", icon: "ReactLight" },
@@ -31,8 +29,6 @@ export const DATA = {
     },
     {
       category: "Backend Development",
-      description:
-        "Designing scalable server-side applications, logic, and RESTful APIs.",
       icon: "Server",
       technologies: [
         { name: "Node.js", icon: "Nodejs" },
@@ -45,8 +41,6 @@ export const DATA = {
     },
     {
       category: "Database & Storage",
-      description:
-        "Managing schemas, data optimization, and query performance.",
       icon: "Database",
       technologies: [
         { name: "MySQL", icon: "Mysql" },
@@ -56,8 +50,6 @@ export const DATA = {
     },
     {
       category: "Tools & Analytics",
-      description:
-        "Version control, deployment, and performance tracking tools.",
       icon: "Wrench",
       technologies: [
         { name: "Git", icon: "Git" },
@@ -93,7 +85,6 @@ export const DATA = {
     {
       company: "PSC Computer",
       href: "https://www.psccomputer.com.kh/",
-      badges: [],
       location: "Phnom Penh, Cambodia",
       title: "Web Developer",
       logoUrl: "/psc.png",
@@ -104,7 +95,6 @@ export const DATA = {
     },
     {
       company: "Mantic Cup",
-      badges: [],
       href: "https://manticcup.vercel.app/",
       location: "Phnom Penh, Cambodia",
       title: "Web Developer",
@@ -117,7 +107,6 @@ export const DATA = {
     {
       company: "KiloIT",
       href: "http://kh.linkedin.com/company/kiloit-org",
-      badges: [],
       location: "phnom Penh, Cambodia",
       title: "Front-End Developer",
       logoUrl: "/kiloIt.jpg",
@@ -184,7 +173,6 @@ export const DATA = {
       title: "Full Stack E-Commerce",
       href: "https://psar-online.onrender.com/",
       dates: "Nov 2026 - Oct 2024",
-      active: true,
       description:
         "PERN Stack Project - React.js, Node.js, Express.js, PostgreSQL, Prisma, TailwindCSS, Stripe, Shadcn UI, Magic UI",
       technologies: [
@@ -203,13 +191,11 @@ export const DATA = {
         },
       ],
       image: "/psar-web.webp",
-      video: "",
     },
     {
       title: "Mantic Cup",
       href: "https://manticcup.vercel.app/",
       dates: "June 2025 - Present",
-      active: true,
       description: "Designed, developed and sold animated UI components.",
       technologies: ["React.js", "Typescript", "MySQL", "TailwindCSS"],
       links: [
@@ -220,13 +206,11 @@ export const DATA = {
         },
       ],
       image: "/mantic-web.png",
-      video: "",
     },
     {
       title: "Real Time Chat App",
       href: "https://imessage-gz4s.onrender.com/",
       dates: "August 2026 - September 2026",
-      active: true,
       description:
         "MERN Stack Project - React.js & Socket.io for real-time messaging, Node.js & Express.js for backend, MongoDB for database, TailwindCSS for styling.",
       technologies: [
@@ -245,13 +229,11 @@ export const DATA = {
         },
       ],
       image: "/real-time.webp",
-      video: "",
     },
     {
       title: "Movie Website",
       href: "https://pt-movie-next-js.vercel.app/",
       dates: "April 2026 - March 2026",
-      active: true,
       description:
         "Next.js Project - TMDB API for movie data, Next.js for server-side rendering, TailwindCSS for styling, and React for building UI components.",
       technologies: [
@@ -268,7 +250,6 @@ export const DATA = {
         },
       ],
       image: "/movie-web.webp",
-      video: "",
     },
   ],
   hackathons: [
