@@ -77,7 +77,6 @@ export const DATA = {
   ],
 
   contact: {
-    // TODO: replace with your real email and phone number
     email: "rypheaktra120624@gmail.com",
     tel: "+855 93 965 667",
     social: {
