@@ -58,7 +58,7 @@ export const DATA = {
       category: "Tools & Analytics",
       description:
         "Version control, deployment, and performance tracking tools.",
-      icon: "Wrench", // or layout icon
+      icon: "Wrench",
       technologies: [
         { name: "Git", icon: "Git" },
         { name: "Google Analytics", icon: "GoogleAnalytics" },
