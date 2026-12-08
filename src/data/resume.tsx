@@ -17,7 +17,7 @@ export const DATA = {
       category: "Frontend & Mobile",
       description:
         "Building responsive, dynamic user interfaces and cross-platform applications.",
-      icon: "Code", // or any Lucide icon representing code/frontend
+      icon: "Code",
       technologies: [
         { name: "React", icon: "ReactLight" },
         { name: "Next.js", icon: "NextjsIconDark" },
