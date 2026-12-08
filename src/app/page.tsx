@@ -12,6 +12,12 @@ import WorkSection from "@/components/section/work-section";
 import { OrbitAvatar } from "@/components/orbit-avatar";
 import SkillCard from "@/components/skillCard";
 
+import {
+  AnimatedSpan,
+  Terminal,
+  TypingAnimation,
+} from "@/components/ui/terminal";
+
 const BLUR_FADE_DELAY = 0.04;
 
 const slugs = [
@@ -76,7 +82,42 @@ export default function Page() {
             </div>
           </div>
         </section>
-
+        <section>
+          <Terminal className="h-auto max-h-none">
+            <TypingAnimation>&gt; const dev = &#123;</TypingAnimation>
+            <AnimatedSpan className="pl-4">
+              <span>
+                name: <span className="text-green-500">RY Pheaktra</span>,
+              </span>
+            </AnimatedSpan>
+            <AnimatedSpan className="pl-4">
+              <span>
+                role: <span className="text-green-500">Web Developer</span>,
+              </span>
+            </AnimatedSpan>
+            <AnimatedSpan className="pl-4">
+              <span>
+                location:{" "}
+                <span className="text-green-500">
+                  Kandal &amp; Phnom Penh, Cambodia
+                </span>
+                ,
+              </span>
+            </AnimatedSpan>
+            <AnimatedSpan className="pl-4">
+              <span>
+                stack: [<span className="text-yellow-500">Front-End</span>,{" "}
+                <span className="text-yellow-500">Back-End</span>],
+              </span>
+            </AnimatedSpan>
+            <AnimatedSpan className="pl-4">
+              <span>
+                passion: <span className="text-green-500">Web Developer</span>
+              </span>
+            </AnimatedSpan>
+            <AnimatedSpan>&#125;;</AnimatedSpan>
+          </Terminal>
+        </section>
         <section id="about">
           <div className="flex min-h-0 flex-col gap-y-4">
             <BlurFade delay={BLUR_FADE_DELAY * 3}>

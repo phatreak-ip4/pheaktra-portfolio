@@ -272,28 +272,69 @@ export const DATA = {
     },
   ],
   hackathons: [
-    // {
-    //   title: "StartHacks I",
-    //   dates: "March 4th - 5th, 2017",
-    //   location: "Waterloo, Ontario",
-    //   description:
-    //     "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
-    //   image:
-    //     "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
-    //   win: "1st Place Winner",
-    //   mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-    //   links: [
-    //     {
-    //       title: "Source (Mobile)",
-    //       icon: <Icons.github className="h-4 w-4" />,
-    //       href: "https://github.com/mattBlackDesign/recipic-ionic",
-    //     },
-    //     {
-    //       title: "Source (Server)",
-    //       icon: <Icons.github className="h-4 w-4" />,
-    //       href: "https://github.com/mattBlackDesign/recipic-rails",
-    //     },
-    //   ],
-    // },
+    {
+      title: "Stomp-react-hooks",
+      dates: "March, 2024",
+      location: "Phnom Penh, Cambodia",
+      description:
+        "An advanced React STOMP WebSocket client with powerful hooks, adaptive throttling, schema validation, session recovery, middleware support, and role-based access control.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://www.npmjs.com/package/stomp-react-hooks",
+        },
+      ],
+    },
+    {
+      title: "React Advanced Logger",
+      dates: "April, 2024",
+      location: "Phnom Penh, Cambodia",
+      description:
+        "A simple yet powerful logger for React applications with full Redux Toolkit integration, environment-aware logging, batching, error capturing, and more.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://www.npmjs.com/package/react-advanced-logger",
+        },
+      ],
+    },
+    {
+      title: "Redux-thunk-wrapper",
+      dates: "June, 2025",
+      location: "Phnom Penh, Cambodia",
+      description:
+        "A reusable React hook to dispatch Redux Toolkit async thunks with built-in loading, retry, and **error handling ** support",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://www.npmjs.com/package/redux-thunk-wrapper",
+        },
+      ],
+    },
+    {
+      title: "Axios-Enhanced-Client",
+      dates: "July, 2025",
+      location: "Phnom Penh, Cambodia",
+      description:
+        "A powerful, feature-rich HTTP client built on top of Axios with built-in support for token refresh, retries, circuit breaker, request debouncing & throttling, offline queueing, request cancellation, batch requests, and more.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://www.npmjs.com/package/axios-enhanced-client",
+        },
+      ],
+    },
   ],
 } as const;
