@@ -18,7 +18,7 @@ export default function HackathonsSection() {
           title="I like building things"
           description={`During my time in university, I attended ${DATA.hackathons.length}+ hackathons. I have built many projects and won several awards. Here are some of the hackathons I have attended and the projects I have built.`}
         />
-        <Timeline>
+        {/* <Timeline>
           {DATA.hackathons.map((hackathon) => (
             <TimelineItem
               key={`${hackathon.title}-${hackathon.dates}`}
@@ -76,7 +76,7 @@ export default function HackathonsSection() {
               </div>
             </TimelineItem>
           ))}
-        </Timeline>
+        </Timeline> */}
       </div>
     </section>
   );

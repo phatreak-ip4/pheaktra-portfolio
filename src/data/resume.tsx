@@ -272,28 +272,28 @@ export const DATA = {
     },
   ],
   hackathons: [
-    {
-      title: "StartHacks I",
-      dates: "March 4th - 5th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
-      win: "1st Place Winner",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source (Mobile)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-ionic",
-        },
-        {
-          title: "Source (Server)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-rails",
-        },
-      ],
-    },
+    // {
+    //   title: "StartHacks I",
+    //   dates: "March 4th - 5th, 2017",
+    //   location: "Waterloo, Ontario",
+    //   description:
+    //     "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
+    //   image:
+    //     "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+    //   win: "1st Place Winner",
+    //   mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
+    //   links: [
+    //     {
+    //       title: "Source (Mobile)",
+    //       icon: <Icons.github className="h-4 w-4" />,
+    //       href: "https://github.com/mattBlackDesign/recipic-ionic",
+    //     },
+    //     {
+    //       title: "Source (Server)",
+    //       icon: <Icons.github className="h-4 w-4" />,
+    //       href: "https://github.com/mattBlackDesign/recipic-rails",
+    //     },
+    //   ],
+    // },
   ],
 } as const;
